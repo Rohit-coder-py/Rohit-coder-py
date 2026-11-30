@@ -22,19 +22,19 @@ focus:    end-to-end AI systems — RAG, agents, deep learning
 belief:   a live app beats a finished tutorial
 ```
 
-I'm a 17-year-old building AI systems, not collecting certificates. Over the last 6 months I went
-from Python basics to deploying **20+ working apps** — multi-agent RAG, multilingual chatbots,
-PyTorch vision models, and classic ML. Everything here is **built, trained, and deployed by me**.
+I'm 17, and I build AI systems — RAG pipelines, multi-agent workflows and PyTorch models —
+then ship them as apps anyone can open. Everything on this page is **built, trained and
+deployed by me**: 20+ live applications, from a multi-agent research assistant to a vision
+model that admits when it isn't sure.
 
-I care more about *"does it actually work for a real person"* than *"is it state of the art"* —
-which is why my projects ship with honest metrics, including the ones that aren't flattering.
+I care more about *"does it work for a real person"* than *"is it state of the art"* —
+which is why my projects ship with honest numbers, including the ones that aren't flattering.
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/1%2C257-contributions-00f0ff?style=flat-square&labelColor=0a0e2a" />
 <img src="https://img.shields.io/badge/27-public%20repos-8a5cff?style=flat-square&labelColor=0a0e2a" />
 <img src="https://img.shields.io/badge/20%2B-live%20apps-00f0ff?style=flat-square&labelColor=0a0e2a" />
-<img src="https://img.shields.io/badge/6-months%20of%20shipping-8a5cff?style=flat-square&labelColor=0a0e2a" />
 
 </div>
 
@@ -103,10 +103,10 @@ Perfect precision, ~60% recall — it never false-alarms, but misses some scams.
 
 <img src="assets/icons/separator.svg" alt="" width="100%" />
 
-## 🧪 Learning lab
+## 📂 More work
 
-Every project I've built while learning — all live, all mine. Not polished products,
-but each one taught me something specific.
+Smaller in scope than the three above, but every one of them solved a different problem —
+and they're all still running.
 
 <details>
 <summary><b>Generative AI & Agents</b> — RAG, prompting, tool calling</summary>
@@ -170,7 +170,7 @@ but each one taught me something specific.
 
 | Repo | What's inside |
 |---|---|
-| [AI Engineering Notebooks](https://github.com/Rohit-coder-py/AI-Engineering-Notebooks) | The full 6-month path: Python → math → ML → DL → GenAI, with every notebook |
+| [AI Engineering Notebooks](https://github.com/Rohit-coder-py/AI-Engineering-Notebooks) | Mathematics for ML, scikit-learn, PyTorch, NLP and GenAI — worked out by hand in notebooks first |
 | [My Projects](https://github.com/Rohit-coder-py/My_Projects) | SQL, data analysis, and early ML projects |
 | [My Portfolio Site](https://rohit-jha.netlify.app/) | Personal site (source: [my_portfolio](https://github.com/Rohit-coder-py/my_portfolio)) |
 
