@@ -28,7 +28,7 @@ I build AI systems end to end. Data, model, API, and a live app anyone can open.
 I report the number that matters. A fraud detector that scores 98% sounds great until you learn that guessing "genuine" every time scores about 95%. So I publish precision and recall next to accuracy.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/1%2C257-contributions-00f0ff?style=flat-square&labelColor=0a0e2a" alt="1,257 contributions">
+  <img src="https://img.shields.io/badge/contributions-1%2C257-00f0ff?style=flat-square&labelColor=0a0e2a" alt="1,257 contributions">
   <img src="https://img.shields.io/badge/public%20repos-27-8a5cff?style=flat-square&labelColor=0a0e2a" alt="27 public repos">
   <img src="https://img.shields.io/badge/live%20apps-20%2B-00f0ff?style=flat-square&labelColor=0a0e2a" alt="20+ live apps">
 </p>
@@ -47,7 +47,7 @@ I report the number that matters. A fraud detector that scores 98% sounds great 
 
 Multi-agent AI workplace. Chat with your PDF, research the live web, or both.<br>You get one sourced answer instead of a pile of snippets.
 
-![agents](https://img.shields.io/badge/agents-4-8a5cff?style=flat-square&labelColor=0a0e2a) ![manual tests](https://img.shields.io/badge/manual%20tests-19%2F19-00f0ff?style=flat-square&labelColor=0a0e2a) ![Docker](https://img.shields.io/badge/Docker-published-8a5cff?style=flat-square&labelColor=0a0e2a)
+![agents](https://img.shields.io/badge/agents-4-8a5cff?style=flat-square&labelColor=0a0e2a) ![manual tests](https://img.shields.io/badge/manual%20tests-19%2F19-00f0ff?style=flat-square&labelColor=0a0e2a) ![image](https://img.shields.io/badge/Docker-published-8a5cff?style=flat-square&labelColor=0a0e2a)
 
 <sub>Planner → Researcher → Document Analyst → Writer</sub><br>
 <sub>Streamlit · LangChain · Groq · FAISS · Docker</sub>
